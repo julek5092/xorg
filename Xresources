@@ -1,0 +1,34 @@
+! Padding (20px)
+XTerm*vt100.internalBorder: 20
+
+! Font (FreeType / TrueType monospace at 11.25pt)
+XTerm*faceName: monospace
+XTerm*faceSize: 11.25
+
+! Alacritty default primary & cursor colors
+XTerm*background:  #181818
+XTerm*foreground:  #d8d8d8
+XTerm*cursorColor: #d8d8d8
+
+! Alacritty default normal colors (0-7)
+XTerm*color0:      #181818
+XTerm*color1:      #ac4242
+XTerm*color2:      #90a959
+XTerm*color3:      #f4bf75
+XTerm*color4:      #6a9fb5
+XTerm*color5:      #aa759f
+XTerm*color6:      #75b5aa
+XTerm*color7:      #d8d8d8
+
+! Alacritty default bright colors (8-15)
+XTerm*color8:      #6b6b6b
+XTerm*color9:      #c55555
+XTerm*color10:     #aac474
+XTerm*color11:     #feca88
+XTerm*color12:     #82b8c8
+XTerm*color13:     #c28cb8
+XTerm*color14:     #93d3c3
+XTerm*color15:     #f8f8f8
+
+XTerm*vt100.resizeGravity: NorthWest
+XTerm*vt100.freeBoldBox: true
