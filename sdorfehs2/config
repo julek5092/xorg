@@ -1,0 +1,6 @@
+set ignoreresizehints 1
+set barsticky 1
+set barinpadding 0
+set padding 10 10 10 10
+set gap 10
+#hsplit
