@@ -32,3 +32,5 @@ XTerm*color15:     #f8f8f8
 
 XTerm*vt100.resizeGravity: NorthWest
 XTerm*vt100.freeBoldBox: true
+
+XTerm*ScrollBar: false
