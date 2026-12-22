@@ -1,71 +1,36 @@
-#! Padding (20px)
-#XTerm*vt100.internalBorder: 20
+! Padding (20px)
+XTerm*vt100.internalBorder: 20
 
-#! Font (FreeType / TrueType monospace at 11.25pt)
-#XTerm*faceName: monospace
-#XTerm*faceSize: 11.25
+! Font (FreeType / TrueType monospace at 11.25pt)
+XTerm*faceName: monospace
+XTerm*faceSize: 11.25
 
-#! Alacritty default primary & cursor colors
+! Alacritty default primary & cursor colors
 #XTerm*background:  #181818
 #XTerm*foreground:  #d8d8d8
 #XTerm*cursorColor: #d8d8d8
 
-#! Alacritty default normal colors (0-7)
-#XTerm*color0:      #181818
-#XTerm*color1:      #ac4242
-#XTerm*color2:      #90a959
-#XTerm*color3:      #f4bf75
-#XTerm*color4:      #6a9fb5
-#XTerm*color5:      #aa759f
-#XTerm*color6:      #75b5aa
-#XTerm*color7:      #d8d8d8
+! Alacritty default normal colors (0-7)
+XTerm*color0:      #181818
+XTerm*color1:      #ac4242
+XTerm*color2:      #90a959
+XTerm*color3:      #f4bf75
+XTerm*color4:      #6a9fb5
+XTerm*color5:      #aa759f
+XTerm*color6:      #75b5aa
+XTerm*color7:      #d8d8d8
 
-#! Alacritty default bright colors (8-15)
-#XTerm*color8:      #6b6b6b
-#XTerm*color9:      #c55555
-#XTerm*color10:     #aac474
-#XTerm*color11:     #feca88
-#XTerm*color12:     #82b8c8
-#XTerm*color13:     #c28cb8
-#XTerm*color14:     #93d3c3
-#XTerm*color15:     #f8f8f8
+! Alacritty default bright colors (8-15)
+XTerm*color8:      #6b6b6b
+XTerm*color9:      #c55555
+XTerm*color10:     #aac474
+XTerm*color11:     #feca88
+XTerm*color12:     #82b8c8
+XTerm*color13:     #c28cb8
+XTerm*color14:     #93d3c3
+XTerm*color15:     #f8f8f8
 
-#XTerm*vt100.resizeGravity: NorthWest
-#XTerm*vt100.freeBoldBox: true
+XTerm*vt100.resizeGravity: NorthWest
+XTerm*vt100.freeBoldBox: true
 
-#XTerm*ScrollBar: false
-
-
-
-
-
-xterm*renderFont: true
-xterm*faceName: IBM Plex Mono
-xterm*faceSize: 11
-
-! Base colors
-XTerm*background:  #162124
-XTerm*foreground:  #aeb6b8
-XTerm*cursorColor: #c8d0d2
-XTerm*colorBDMode: true
-XTerm*colorBD:     #d4dcde
-
-! Normal colors (0-7): muted slate-gray monochrome scale
-XTerm*color0:      #181c1e
-XTerm*color1:      #6e777a
-XTerm*color2:      #7d878a
-XTerm*color3:      #8c9699
-XTerm*color4:      #626c70
-XTerm*color5:      #757f82
-XTerm*color6:      #838e91
-XTerm*color7:      #aeb6b8
-
-! Bright colors (8-15): dim timestamps up to crisp highlights
-XTerm*color8:      #475054
-XTerm*color9:      #8f999c
-XTerm*color10:     #9ea8ab
-XTerm*color11:     #aeb7ba
-XTerm*color12:     #828d91
-XTerm*color13:     #96a0a3
-XTerm*color14:     #a5afb2
-XTerm*color15:     #d4dcde
+XTerm*ScrollBar: false
