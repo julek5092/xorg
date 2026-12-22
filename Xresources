@@ -6,9 +6,9 @@ XTerm*faceName: monospace
 XTerm*faceSize: 11.25
 
 ! Alacritty default primary & cursor colors
-#XTerm*background:  #181818
-#XTerm*foreground:  #d8d8d8
-#XTerm*cursorColor: #d8d8d8
+XTerm*background:  #181818
+XTerm*foreground:  #d8d8d8
+XTerm*cursorColor: #d8d8d8
 
 ! Alacritty default normal colors (0-7)
 XTerm*color0:      #181818
