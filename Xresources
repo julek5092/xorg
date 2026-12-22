@@ -44,7 +44,7 @@ xterm*faceName: IBM Plex Mono
 xterm*faceSize: 11
 
 ! Base colors
-XTerm*background:  #1f2426
+XTerm*background:  #162124
 XTerm*foreground:  #aeb6b8
 XTerm*cursorColor: #c8d0d2
 XTerm*colorBDMode: true
