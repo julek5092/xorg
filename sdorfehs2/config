@@ -1,6 +1,29 @@
+#set ignoreresizehints 1
+#set barsticky 1
+#set barinpadding 0
+#set padding 8 8 8 8
+#set gap 4
+#hsplit
+
+
+# ~/.config/sdorfehs/config
+set startupmessage 0
+set font "IBM Plex Mono:size=12"
+set bgcolor #162022
+set fgcolor #9aa8ac
+set fwcolor #162022
+set bwcolor #162022
+set border 0
+set barborder 0
+set barsticky 0
 set ignoreresizehints 1
-set barsticky 1
-set barinpadding 0
-set padding 8 8 8 8
-set gap 4
+
+# space around the windows so the wallpaper shows (left top right bottom)
+set padding 40 40 40 40
+set gap 20
+
+#bind c exec xterm
+#bind C-c exec xterm
+
+#exec feh --bg-fill ~/wallpaper.png
 hsplit
