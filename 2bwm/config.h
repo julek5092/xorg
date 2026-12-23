@@ -21,7 +21,7 @@ static const uint8_t offsets[] = {0,0,0,28} /* leave room for the bottom bar */;
  *6)emptycol         */
 static const char *colors[] = {"#7345b2","#b7a2db","#8f6cc4","#5a2f99","#a884d8","#371b66","#371b66"};
 /* if this is set to true the inner border and outer borders colors will be swapped */
-static const bool inverted_colors = true;
+static const bool inverted_colors = false;
 ///---Cursor---///
 /* default position of the cursor:
  * correct values are:
