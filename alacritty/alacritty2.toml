@@ -1,0 +1,35 @@
+[window]
+padding = { x = 8, y = 8 }
+dynamic_padding = true
+
+[font]
+normal = { family = "DejaVu Sans Mono" }
+size = 7
+
+[colors.primary]
+background = "#1f3661"
+foreground = "#dce4f5"
+
+[colors.cursor]
+cursor = "#fbfbfb"
+text = "#1f3661"
+
+[colors.normal]
+black = "#152747"
+red = "#d99ab8"
+green = "#9fc7d9"
+yellow = "#cdd9f0"
+blue = "#6f93d6"
+magenta = "#9aa6e0"
+cyan = "#a8cbee"
+white = "#c8d3ea"
+
+[colors.bright]
+black = "#4a6db5"
+red = "#eab4cd"
+green = "#bcdcea"
+yellow = "#e2eafa"
+blue = "#8fafe8"
+magenta = "#b6c0ee"
+cyan = "#c6def7"
+white = "#fbfbfb"
